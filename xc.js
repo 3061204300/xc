@@ -1,5 +1,5 @@
 [rewrite_local]
-^https:\/\/gw\.xiaocantech\.com\/rpc url script-request-header https://你的地址/xc_header.js
+^https:\/\/gw\.xiaocantech\.com\/rpc url script-request-header https://raw.githubusercontent.com/3061204300/xc/refs/heads/main/xc.js
 
 [MITM]
 hostname = gw.xiaocantech.com
